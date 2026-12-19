@@ -148,7 +148,7 @@
     100%{ r:16; opacity:0; }
   }
 
-  .heroinner{position:relative; z-index:1; display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(28px,5vw,56px); align-items:end;}
+  .heroinner{position:relative; z-index:1; display:grid; grid-template-columns:1fr; gap:clamp(28px,5vw,56px); align-items:end;}
   @media (max-width:840px){ .heroinner{grid-template-columns:1fr;} }
   .kicker{font-family:"JetBrains Mono",monospace; font-size:.8rem; color:var(--ink-dim); letter-spacing:.08em; margin-bottom:14px; display:flex; gap:10px; align-items:center;}
   .kicker .lit{color:var(--beacon);}
@@ -291,10 +291,9 @@
 
 <header class="top">
   <div class="navrow">
-    <div class="mark"><span class="dot" aria-hidden="true"></span>AR — SOFTWARE ENGINEER</div>
+    <div class="mark"><span class="dot" aria-hidden="true"></span>AR — JAVA FULL-STACK DEVELOPER</div>
     <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
     <nav class="links" id="navLinks">
-      <a href="#about" data-nav>About</a>
       <a href="#experience" data-nav>Experience</a>
       <a href="#projects" data-nav>Projects</a>
       <a href="#skills" data-nav>Skills</a>
@@ -339,50 +338,15 @@
           <span class="word"><span>Ankit</span></span>
           <span class="word"><span>Rawat</span></span>
         </h1>
-        <p class="role" id="heroRole">Software Engineer — Backend &amp; Full-Stack (.NET / Angular)</p>
-        <p class="lede" data-reveal>Three years building enterprise systems that run in the real world — a wildlife-tracking platform used by state forest departments, and a transportation management system that runs payroll for drivers and owner-operators. Mainly ASP.NET Core, C#, and PostgreSQL, with Angular and React on top.</p>
+        <p class="role" id="heroRole">Java Full-Stack Developer — Spring Boot · Angular</p>
+        <p class="lede" data-reveal>2+ years building enterprise web apps, REST APIs and geospatial systems with Java, Spring Boot, Angular and PostgreSQL.</p>
         <div class="chiprow" data-reveal>
-          <a class="chip primary" href="mailto:ankitrawat20052001@gmail.com">Email me</a>
+          <a class="chip primary" href="mailto:theankit.rawat20@gmail.com">Email me</a>
           <a class="chip" href="https://linkedin.com/in/ankit-rawat01" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="chip" href="tel:+917668942630">+91 76689 42630</a>
         </div>
       </div>
-      <div class="console" data-reveal aria-label="status panel">
-        <div class="barrow"><span></span><span></span><span></span><span class="lbl mono">patrol_status.sh</span></div>
-        <pre><span class="p">$</span> whoami
-Ankit Rawat — Software Programmer
-
-<span class="p">$</span> status --check
-<span class="k live">●</span> <span class="live">open to new opportunities</span>
-
-<span class="p">$</span> currently_shipping
-M-STrIPES — patrol &amp; monitoring APIs
-for state forest departments
-(ASP.NET Core · PostgreSQL · Leaflet.js)
-
-<span class="p">$</span> _</pre>
       </div>
-    </div>
-  </section>
-
-  <section aria-label="highlights" style="padding-block:40px 0; border-bottom:none;">
-    <div class="stats" data-reveal>
-      <div class="stat"><div class="num" data-count="3" data-suffix=" yrs">0 yrs</div><div class="lbl">professional experience</div></div>
-      <div class="stat"><div class="num mono">Multi-state</div><div class="lbl">govt. deployment (M-STrIPES)</div></div>
-      <div class="stat"><div class="num" data-count="200" data-prefix="" data-suffix="+">0+</div><div class="lbl">LeetCode problems solved</div></div>
-      <div class="stat"><div class="num" data-count="841" data-decimals="2" data-divide="100">0.00</div><div class="lbl">CGPA, B.Tech CSE</div></div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="eyebrow" data-n="01">About</div>
-    <div class="about">
-      <h2 data-reveal>Summary</h2>
-      <div data-reveal>
-        <p>I'm a results-driven software engineer with three years of experience building scalable enterprise applications on ASP.NET Core, C#, and PostgreSQL — usually with a microservices architecture, RESTful APIs underneath, and Angular or React on top.</p>
-        <p>Most of my work has been on systems where reliability matters more than novelty: a government wildlife-monitoring platform that has to work for field staff with patchy connectivity, and a logistics platform where a bug in the payroll module means someone's paycheck is wrong. I like translating messy, real-world requirements — from forest rangers, drivers, dispatchers — into software that's straightforward to run and maintain.</p>
-      </div>
-    </div>
   </section>
 
   <section id="experience">
@@ -392,36 +356,22 @@ for state forest departments
 
       <article class="job" data-reveal>
         <div class="node"></div>
-        <div class="when"><span class="range">Feb 2025 — Present</span><span class="loc">· Dehradun, India</span></div>
+        <div class="when"><span class="range">Feb 2025 — Present</span><span class="loc">· Dehradun, Uttarakhand</span></div>
         <h3>Software Programmer</h3>
         <div class="company">Integrated Geo-Informatics Solutions Pvt. Ltd.</div>
         <ul>
-          <li>Build backend APIs and data-processing workflows for <strong>M-STrIPES</strong>, a government wildlife-monitoring system used by forest department personnel across multiple states.</li>
-          <li>Built an interactive dashboard that parses and visualizes SQLite files collected manually from field devices, with Leaflet.js maps for geospatial patrol data.</li>
-          <li>Designed RESTful API endpoints for mobile and web clients, tuned for reliability in low-connectivity field environments.</li>
-          <li>Work directly with government stakeholders to align features with conservation and reporting requirements.</li>
+          <li>Java/Spring Boot/PostgreSQL APIs for government apps: <strong>M-STrIPES</strong> tiger monitoring (multi-state) and <strong>UKIFLMS</strong> forest land management, with Leaflet.js maps.</li>
         </ul>
-        <div class="stackrow">
-          <span class="tag">ASP.NET Core</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Leaflet.js</span><span class="tag">REST APIs</span><span class="tag">Git</span>
-        </div>
       </article>
 
       <article class="job" data-reveal>
         <div class="node"></div>
-        <div class="when"><span class="range">Dec 2023 — Jan 2025</span><span class="loc">· Dehradun, India</span></div>
-        <h3>Software Engineer</h3>
+        <div class="when"><span class="range">Dec 2023 — Jan 2025</span><span class="loc">· Dehradun, Uttarakhand</span></div>
+        <h3>Software Engineer Intern</h3>
         <div class="company">Arohar Technologies Pvt. Ltd.</div>
         <ul>
-          <li>Led full-stack development of <strong>fre8</strong>, an enterprise Transportation Management System, using ASP.NET Core and Angular in a microservices architecture.</li>
-          <li>Architected RESTful APIs in C# / ASP.NET Core for performance, security, and scalability across distributed services.</li>
-          <li>Implemented JWT-based authentication and role-based authorization to control access across the platform.</li>
-          <li>Designed a payroll module for drivers and owner-operators, including compensation calculations and automated payout workflows.</li>
-          <li>Built document-upload and check-in/check-out task management for drivers, joining Angular components to .NET APIs and PostgreSQL.</li>
-          <li>Owned features end-to-end — requirements, system design, deployment, and post-release support — in an Agile/Scrum team using Jira and Git.</li>
+          <li>Spring Boot APIs and Angular features for <strong>FRE8</strong>, an enterprise Transportation Management System.</li>
         </ul>
-        <div class="stackrow">
-          <span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">Angular</span><span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Jira</span>
-        </div>
       </article>
 
     </div>
@@ -429,15 +379,12 @@ for state forest departments
 
   <section id="projects">
     <div class="eyebrow" data-n="03">Projects</div>
-    <h2 style="margin-bottom:22px;" data-reveal>Independent work</h2>
+    <h2 style="margin-bottom:22px;" data-reveal>Projects</h2>
     <div class="cards">
       <div class="card" data-reveal data-spotlight>
-        <h3>ClassTrack — Coaching Institute Management Platform</h3>
-        <div class="sub">Jan 2023 – Mar 2023</div>
-        <p>A full-featured management platform for coaching institutes, with separate Student, Admin, and Faculty portals on an ASP.NET Core backend and a React.js frontend. Added JWT-based authentication with role-based access control, and designed the SQL Server schemas behind scheduling, user management, and institutional records.</p>
-        <div class="stackrow">
-          <span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">React.js</span><span class="tag">SQL Server</span><span class="tag">JWT</span>
-        </div>
+        <h3>Plug-and-Play Spring Boot API Gateway</h3>
+        <div class="sub">Microservices Architecture</div>
+        <p>Spring Boot API Gateway with dynamic routing, rate limiting and usage analytics.</p>
       </div>
     </div>
   </section>
@@ -445,51 +392,17 @@ for state forest departments
   <section id="skills">
     <div class="eyebrow" data-n="04">Skills</div>
     <h2 data-reveal>Technical toolkit</h2>
-    <div class="marquee" data-reveal>
-      <div class="marquee-track" id="marqueeTrack">
-        <span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">Angular</span><span class="tag">React.js</span><span class="tag">PostgreSQL</span><span class="tag">TypeScript</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">JWT Auth</span><span class="tag">Leaflet.js</span><span class="tag">Entity Framework</span><span class="tag">SQL Server</span>
-      </div>
-    </div>
-    <div class="skillgrid">
-      <div class="skillgroup" data-reveal>
-        <h3>Backend</h3>
-        <div class="taglist"><span class="tag">ASP.NET Core</span><span class="tag">C#</span><span class="tag">RESTful APIs</span><span class="tag">Microservices</span></div>
-      </div>
-      <div class="skillgroup" data-reveal>
-        <h3>Frontend</h3>
-        <div class="taglist"><span class="tag">Angular</span><span class="tag">React.js</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap</span><span class="tag">Tailwind CSS</span></div>
-      </div>
-      <div class="skillgroup" data-reveal>
-        <h3>Databases</h3>
-        <div class="taglist"><span class="tag">PostgreSQL</span><span class="tag">Entity Framework Core</span><span class="tag">SQL Server</span><span class="tag">SQLite</span></div>
-      </div>
-      <div class="skillgroup" data-reveal>
-        <h3>Tools &amp; Practices</h3>
-        <div class="taglist"><span class="tag">Git / GitHub</span><span class="tag">Jira</span><span class="tag">Visual Studio</span><span class="tag">VS Code</span><span class="tag">Postman</span><span class="tag">IIS</span><span class="tag">JWT Auth</span></div>
-      </div>
-      <div class="skillgroup" data-reveal>
-        <h3>CS Fundamentals</h3>
-        <div class="taglist"><span class="tag">Data Structures &amp; Algorithms</span><span class="tag">OOP</span><span class="tag">SOLID Principles</span><span class="tag">DBMS</span><span class="tag">Networking</span></div>
-      </div>
-    </div>
+    <div class="taglist" data-reveal style="margin-top:16px"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">PostGIS</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">Leaflet.js</span><span class="tag">Git</span><span class="tag">Maven</span></div>
   </section>
 
   <section id="education">
-    <div class="eyebrow" data-n="05">Education &amp; Certifications</div>
-    <div class="edugrid">
+    <div class="eyebrow" data-n="05">Education</div>
+    <div class="edugrid" style="grid-template-columns:1fr;">
       <div data-reveal>
         <h3>Education</h3>
-        <div class="degree">Bachelor of Technology — Computer Science Engineering</div>
+        <div class="degree">Bachelor of Technology — Computer Science and Engineering</div>
         <div class="school">Graphic Era Hill University</div>
         <div class="meta">2020 – 2024 · Dehradun, Uttarakhand · CGPA 8.41</div>
-      </div>
-      <div data-reveal>
-        <h3>Certifications &amp; Achievements</h3>
-        <ul class="certs">
-          <li><b>Udemy —</b> "React – The Complete Guide 2023," covering modern component-based frontend architecture.</li>
-          <li><b>Finalist, CodeZilla Hackathon 2021–22</b> (Graphic Era Hill University) — built a centralized multi-campus sports portal in a 24-hour team hackathon.</li>
-          <li><b>LeetCode —</b> 200+ problems solved, building algorithmic problem-solving skills.</li>
-        </ul>
       </div>
     </div>
   </section>
@@ -501,14 +414,14 @@ for state forest departments
     <div class="contactgrid">
       <h2 data-reveal>Let's talk about what you're building.</h2>
       <div class="contactlinks" data-reveal>
-        <a href="mailto:ankitrawat20052001@gmail.com">ankitrawat20052001@gmail.com<button id="copyBtn" type="button">copy</button></a>
+        <a href="mailto:theankit.rawat20@gmail.com">theankit.rawat20@gmail.com<button id="copyBtn" type="button">copy</button></a>
         <a href="tel:+917668942630">+91 76689 42630</a>
         <a href="https://linkedin.com/in/ankit-rawat01" target="_blank" rel="noopener">linkedin.com/in/ankit-rawat01 ↗</a>
         <span>Dehradun, Uttarakhand, India</span>
       </div>
     </div>
     <div class="fineprint">
-      <span>Ankit Rawat — Software Engineer</span>
+      <span>Ankit Rawat — Java Full-Stack Developer</span>
       <span id="year"></span>
     </div>
   </div>
@@ -543,7 +456,7 @@ for state forest departments
     var copyBtn = document.getElementById('copyBtn');
     copyBtn && copyBtn.addEventListener('click', function(e){
       e.preventDefault();
-      var email = 'ankitrawat20052001@gmail.com';
+      var email = 'theankit.rawat20@gmail.com';
       function done(){ copyBtn.textContent = 'copied'; setTimeout(function(){ copyBtn.textContent = 'copy'; }, 1600); }
       if (navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(email).then(done).catch(function(){ copyBtn.textContent = 'try manually'; });
@@ -615,7 +528,7 @@ for state forest departments
   try{
     var progress = document.getElementById('progress');
     var navLinks = document.querySelectorAll('nav.links a[data-nav]');
-    var sectionIds = ['about','experience','projects','skills','education','contact'];
+    var sectionIds = ['experience','projects','skills','education','contact'];
     var timeline = document.getElementById('timeline');
     function onScroll(){
       var h = document.documentElement;
